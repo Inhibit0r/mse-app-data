@@ -1,6 +1,6 @@
 {
  "course": 4,
- "generatedAt": "2026-11-26T18:12:05+00:00",
+ "generatedAt": "2026-11-28T19:09:44+00:00",
  "groups": [
   1,
   2,
@@ -10183,7 +10183,59 @@
   },
   {
    "audience": "stream",
+   "cell": "G8",
+   "date": "2026-12-05",
+   "end": "13:55",
+   "flags": {
+    "conflict": false
+   },
+   "id": "32515b7f85c4",
+   "kind": "lecture",
+   "lessonKey": "4e755c847591",
+   "pair": 3,
+   "raw": "ЛЕКЦИЯ МИРОВАЯ ЭКОНОМИКА II Пылин А.Г. 302",
+   "segments": [
+    {
+     "groups": [],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Пылин А.Г."
+    }
+   ],
+   "start": "12:25",
+   "subject": "Мировая экономика II",
+   "subjectRaw": "МИРОВАЯ ЭКОНОМИКА II",
+   "timeOverride": false
+  },
+  {
+   "audience": "stream",
    "cell": "G10",
+   "date": "2026-12-05",
+   "end": "15:40",
+   "flags": {
+    "conflict": false
+   },
+   "id": "ee976864f3c9",
+   "kind": "lecture",
+   "lessonKey": "c03afa8039b9",
+   "pair": 4,
+   "raw": "ЛЕКЦИЯ МИРОВАЯ ЭКОНОМИКА II Пылин А.Г. 302",
+   "segments": [
+    {
+     "groups": [],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Пылин А.Г."
+    }
+   ],
+   "start": "14:10",
+   "subject": "Мировая экономика II",
+   "subjectRaw": "МИРОВАЯ ЭКОНОМИКА II",
+   "timeOverride": false
+  },
+  {
+   "audience": "stream",
+   "cell": "G11",
    "date": "2026-12-05",
    "end": "15:40",
    "flags": {
@@ -12615,7 +12667,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 397,
+  "cells": 399,
   "dateRanges": [
    [
     "2026-09-01",
@@ -12744,8 +12796,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "E597A3A73D675C8A6C3254459DA74FB2F9653104",
-  "mtime": 1795716675,
+  "hash": "F7ACAECA30961F3EE7A2AFF8701FDD75F908BFAD",
+  "mtime": 1795892967,
   "name": "4_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "4 курс_СЕНТЯБРЬ_26, 4 курс_ОКТЯБРЬ_26, 4 курс_НОЯБРЬ_26, 4 курс_ДЕКАБРЬ_26 ",
