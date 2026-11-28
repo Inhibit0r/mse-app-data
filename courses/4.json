@@ -1,6 +1,6 @@
 {
  "course": 4,
- "generatedAt": "2026-11-28T19:09:44+00:00",
+ "generatedAt": "2026-11-28T19:14:45+00:00",
  "groups": [
   1,
   2,
@@ -9536,6 +9536,64 @@
    "timeOverride": false
   },
   {
+   "audience": "groups",
+   "cell": "B12",
+   "date": "2026-11-30",
+   "end": "17:15",
+   "flags": {
+    "conflict": false
+   },
+   "id": "abab85763a6e",
+   "kind": "seminar",
+   "lessonKey": "42bf965c17aa",
+   "pair": 5,
+   "raw": "СЗ МИРОВАЯ ЭКОНОМИКА II 1,4 гр. Головнин М.Ю. 302",
+   "segments": [
+    {
+     "groups": [
+      1,
+      4
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Головнин М.Ю."
+    }
+   ],
+   "start": "15:45",
+   "subject": "Мировая экономика II",
+   "subjectRaw": "МИРОВАЯ ЭКОНОМИКА II",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "B14",
+   "date": "2026-11-30",
+   "end": "18:50",
+   "flags": {
+    "conflict": false
+   },
+   "id": "cf2513b697ed",
+   "kind": "seminar",
+   "lessonKey": "7c9ac9fc7e3c",
+   "pair": 6,
+   "raw": "СЗ МИРОВАЯ ЭКОНОМИКА II 2,3 гр. Головнин М.Ю. 302",
+   "segments": [
+    {
+     "groups": [
+      2,
+      3
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Головнин М.Ю."
+    }
+   ],
+   "start": "17:20",
+   "subject": "Мировая экономика II",
+   "subjectRaw": "МИРОВАЯ ЭКОНОМИКА II",
+   "timeOverride": false
+  },
+  {
    "audience": "stream",
    "cell": "C4",
    "date": "2026-12-01",
@@ -9647,15 +9705,15 @@
    "flags": {
     "conflict": false
    },
-   "id": "802c80346519",
+   "id": "95bbc041ee28",
    "kind": "seminar",
    "lessonKey": "2485211c77f5",
    "pair": 5,
-   "raw": "СЗ ЭКСПЕРИМЕНТАЛЬНАЯ ЭКОНОМИКА Колпаков Д.В. 304",
+   "raw": "СЗ ЭКСПЕРИМЕНТАЛЬНАЯ ЭКОНОМИКА Колпаков Д.В. 303",
    "segments": [
     {
      "groups": [],
-     "room": "304",
+     "room": "303",
      "subgroup": "",
      "teacher": "Колпаков Д.В."
     }
@@ -9699,11 +9757,11 @@
    "flags": {
     "conflict": false
    },
-   "id": "a0fd6aa69ecd",
+   "id": "13f5fc0ea6d0",
    "kind": "seminar",
    "lessonKey": "029ac1473f93",
    "pair": 2,
-   "raw": "СЗ ТОР 1 гр. Селезнев А.И. 315 4гр. Аванесова И.Б. 418",
+   "raw": "СЗ ТОР 1 гр. Селезнев А.И. 315 4гр. Аванесова И.Б. 316",
    "segments": [
     {
      "groups": [
@@ -9717,7 +9775,7 @@
      "groups": [
       4
      ],
-     "room": "418",
+     "room": "316",
      "subgroup": "",
      "teacher": "Аванесова И.Б."
     }
@@ -9793,17 +9851,17 @@
    "flags": {
     "conflict": false
    },
-   "id": "a647208b6a93",
+   "id": "40a1504c73a4",
    "kind": "seminar",
    "lessonKey": "d37550bc17fe",
    "pair": 3,
-   "raw": "СЗ ТОР 2 гр. Аванесова И.Б. 418",
+   "raw": "СЗ ТОР 2 гр. Аванесова И.Б. 317",
    "segments": [
     {
      "groups": [
       2
      ],
-     "room": "418",
+     "room": "317",
      "subgroup": "",
      "teacher": "Аванесова И.Б."
     }
@@ -9873,15 +9931,15 @@
    "flags": {
     "conflict": false
    },
-   "id": "b62bc767b417",
+   "id": "d098deb66910",
    "kind": "lecture",
    "lessonKey": "c6473f1f2fff",
    "pair": 1,
-   "raw": "ЛЕКЦИЯ АНАЛИЗ-II Пепа Р.Ю. 308",
+   "raw": "ЛЕКЦИЯ АНАЛИЗ-II Пепа Р.Ю. 302",
    "segments": [
     {
      "groups": [],
-     "room": "308",
+     "room": "302",
      "subgroup": "",
      "teacher": "Пепа Р.Ю."
     }
@@ -9899,18 +9957,18 @@
    "flags": {
     "conflict": false
    },
-   "id": "57fd4ec2e01b",
+   "id": "bcabbbb273b8",
    "kind": "seminar",
    "lessonKey": "09195de5c9f7",
    "pair": 2,
-   "raw": "СЗ ЭКОНОМИКА ТРУДА 1,4 гр. Починкин Д.В. 309",
+   "raw": "СЗ ЭКОНОМИКА ТРУДА 1,4 гр. Починкин Д.В. 302",
    "segments": [
     {
      "groups": [
       1,
       4
      ],
-     "room": "309",
+     "room": "302",
      "subgroup": "",
      "teacher": "Починкин Д.В."
     }
@@ -9928,18 +9986,18 @@
    "flags": {
     "conflict": false
    },
-   "id": "33fab9bd367c",
+   "id": "0411af1d1e5d",
    "kind": "seminar",
    "lessonKey": "2e29edf6e2bc",
    "pair": 2,
-   "raw": "СЗ АНАЛИЗ - II 2,3 гр. Пепа Р.Ю. 113",
+   "raw": "СЗ АНАЛИЗ - II 2,3 гр. Пепа Р.Ю. 418",
    "segments": [
     {
      "groups": [
       2,
       3
      ],
-     "room": "113",
+     "room": "418",
      "subgroup": "",
      "teacher": "Пепа Р.Ю."
     }
@@ -9986,18 +10044,18 @@
    "flags": {
     "conflict": false
    },
-   "id": "698bcd14d8cc",
+   "id": "c4daac8f41ae",
    "kind": "seminar",
    "lessonKey": "ff932f5e13df",
    "pair": 4,
-   "raw": "СЗ АНАЛИЗ - II 1,4 гр. Пепа Р.Ю. 113",
+   "raw": "СЗ АНАЛИЗ - II 1,4 гр. Пепа Р.Ю. 418",
    "segments": [
     {
      "groups": [
       1,
       4
      ],
-     "room": "113",
+     "room": "418",
      "subgroup": "",
      "teacher": "Пепа Р.Ю."
     }
@@ -10006,6 +10064,32 @@
    "subject": "Анализ II",
    "subjectRaw": "АНАЛИЗ - II",
    "timeOverride": false
+  },
+  {
+   "audience": "personal",
+   "cell": "E14",
+   "date": "2026-12-03",
+   "end": "18:50",
+   "flags": {
+    "conflict": false
+   },
+   "id": "e9483a847358",
+   "kind": "retake",
+   "lessonKey": "d730c9ad9e6b",
+   "pair": 6,
+   "raw": "15:45 ПЕРЕСДАЧА ТПЭП Яковлев А.А. Починкин Д.В. 404",
+   "segments": [
+    {
+     "groups": [],
+     "room": "404",
+     "subgroup": "",
+     "teacher": "Яковлев А.А., Починкин Д.В."
+    }
+   ],
+   "start": "15:45",
+   "subject": "ТПЭП",
+   "subjectRaw": "ТПЭП",
+   "timeOverride": true
   },
   {
    "audience": "groups",
@@ -10073,17 +10157,17 @@
    "flags": {
     "conflict": false
    },
-   "id": "f1de26ed3600",
+   "id": "1497809e5503",
    "kind": "seminar",
    "lessonKey": "8ce858035a0d",
    "pair": 2,
-   "raw": "СЗ ТОР 3 гр. Аванесова И.Б. 404",
+   "raw": "СЗ ТОР 3 гр. Аванесова И.Б. 417",
    "segments": [
     {
      "groups": [
       3
      ],
-     "room": "404",
+     "room": "417",
      "subgroup": "",
      "teacher": "Аванесова И.Б."
     }
@@ -10189,15 +10273,15 @@
    "flags": {
     "conflict": false
    },
-   "id": "32515b7f85c4",
+   "id": "824eb199f908",
    "kind": "lecture",
    "lessonKey": "4e755c847591",
    "pair": 3,
-   "raw": "ЛЕКЦИЯ МИРОВАЯ ЭКОНОМИКА II Пылин А.Г. 302",
+   "raw": "ЛЕКЦИЯ МИРОВАЯ ЭКОНОМИКА II Пылин А.Г. 308",
    "segments": [
     {
      "groups": [],
-     "room": "302",
+     "room": "308",
      "subgroup": "",
      "teacher": "Пылин А.Г."
     }
@@ -10215,15 +10299,15 @@
    "flags": {
     "conflict": false
    },
-   "id": "ee976864f3c9",
+   "id": "ad722e7bce15",
    "kind": "lecture",
    "lessonKey": "c03afa8039b9",
    "pair": 4,
-   "raw": "ЛЕКЦИЯ МИРОВАЯ ЭКОНОМИКА II Пылин А.Г. 302",
+   "raw": "ЛЕКЦИЯ МИРОВАЯ ЭКОНОМИКА II Пылин А.Г. 403",
    "segments": [
     {
      "groups": [],
-     "room": "302",
+     "room": "403",
      "subgroup": "",
      "teacher": "Пылин А.Г."
     }
@@ -11028,6 +11112,64 @@
    "timeOverride": false
   },
   {
+   "audience": "groups",
+   "cell": "N8",
+   "date": "2026-12-12",
+   "end": "13:55",
+   "flags": {
+    "conflict": false
+   },
+   "id": "1f20eb970c25",
+   "kind": "seminar",
+   "lessonKey": "b1e1d23399b7",
+   "pair": 3,
+   "raw": "СЗ Мировая экономика II 1,4 гр. Пылин А.Г. 302",
+   "segments": [
+    {
+     "groups": [
+      1,
+      4
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Пылин А.Г."
+    }
+   ],
+   "start": "12:25",
+   "subject": "Мировая экономика II",
+   "subjectRaw": "Мировая экономика II",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "N10",
+   "date": "2026-12-12",
+   "end": "15:40",
+   "flags": {
+    "conflict": false
+   },
+   "id": "16991744b597",
+   "kind": "seminar",
+   "lessonKey": "ae74c10e2ba0",
+   "pair": 4,
+   "raw": "СЗ Мировая экономика II 2,3 гр. Пылин А.Г. 302",
+   "segments": [
+    {
+     "groups": [
+      2,
+      3
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Пылин А.Г."
+    }
+   ],
+   "start": "14:10",
+   "subject": "Мировая экономика II",
+   "subjectRaw": "Мировая экономика II",
+   "timeOverride": false
+  },
+  {
    "audience": "personal",
    "cell": "P4",
    "date": "2026-12-14",
@@ -11823,6 +11965,64 @@
    "start": "14:10",
    "subject": "Контрольная работа мировая экономика-II",
    "subjectRaw": "КОНТРОЛЬНАЯ РАБОТА МИРОВАЯ ЭКОНОМИКА-II",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "U8",
+   "date": "2026-12-19",
+   "end": "13:55",
+   "flags": {
+    "conflict": false
+   },
+   "id": "aa9d6e1e7712",
+   "kind": "seminar",
+   "lessonKey": "0fcdbf95a2d0",
+   "pair": 3,
+   "raw": "СЗ Мировая экономика II 1,4 гр. Пылин А.Г. 302",
+   "segments": [
+    {
+     "groups": [
+      1,
+      4
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Пылин А.Г."
+    }
+   ],
+   "start": "12:25",
+   "subject": "Мировая экономика II",
+   "subjectRaw": "Мировая экономика II",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "U10",
+   "date": "2026-12-19",
+   "end": "15:40",
+   "flags": {
+    "conflict": false
+   },
+   "id": "c332cbf1aaa1",
+   "kind": "seminar",
+   "lessonKey": "ee2781c82872",
+   "pair": 4,
+   "raw": "СЗ Мировая экономика II 2,3 гр. Пылин А.Г. 302",
+   "segments": [
+    {
+     "groups": [
+      2,
+      3
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Пылин А.Г."
+    }
+   ],
+   "start": "14:10",
+   "subject": "Мировая экономика II",
+   "subjectRaw": "Мировая экономика II",
    "timeOverride": false
   },
   {
@@ -12667,7 +12867,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 399,
+  "cells": 406,
   "dateRanges": [
    [
     "2026-09-01",
@@ -12796,8 +12996,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "F7ACAECA30961F3EE7A2AFF8701FDD75F908BFAD",
-  "mtime": 1795892967,
+  "hash": "E06C72231A44DC8F9E4422202BCF52CB5E1CD35A",
+  "mtime": 1795893188,
   "name": "4_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "4 курс_СЕНТЯБРЬ_26, 4 курс_ОКТЯБРЬ_26, 4 курс_НОЯБРЬ_26, 4 курс_ДЕКАБРЬ_26 ",
