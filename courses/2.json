@@ -1,6 +1,6 @@
 {
  "course": 2,
- "generatedAt": "2026-11-28T19:19:45+00:00",
+ "generatedAt": "2026-11-30T07:48:22+00:00",
  "groups": [
   1,
   2,
@@ -17159,18 +17159,18 @@
    "timeOverride": false
   },
   {
-   "audience": "personal",
+   "audience": "stream",
    "cell": "Q12",
    "date": "2026-12-15",
    "end": "17:15",
    "flags": {
     "conflict": false
    },
-   "id": "ac3e70a1fe39",
-   "kind": "pe",
-   "lessonKey": "dcf529b5610b",
+   "id": "1695b9c88fcb",
+   "kind": "other",
+   "lessonKey": "486c120d2357",
    "pair": 5,
-   "raw": "16:35 ФИЗИЧЕСКАЯ КУЛЬТУРА",
+   "raw": "16:35 ЗАЧЕТ ФИЗИЧЕСКАЯ КУЛЬТУРА",
    "segments": [
     {
      "groups": [],
@@ -17180,8 +17180,8 @@
     }
    ],
    "start": "16:35",
-   "subject": "Физическая культура",
-   "subjectRaw": "",
+   "subject": "Зачет физическая культура",
+   "subjectRaw": "ЗАЧЕТ ФИЗИЧЕСКАЯ КУЛЬТУРА",
    "timeOverride": true
   },
   {
@@ -17687,32 +17687,6 @@
    "timeOverride": false
   },
   {
-   "audience": "personal",
-   "cell": "T12",
-   "date": "2026-12-18",
-   "end": "17:15",
-   "flags": {
-    "conflict": false
-   },
-   "id": "3345c60ef07a",
-   "kind": "pe",
-   "lessonKey": "0da69bfe9f2a",
-   "pair": 5,
-   "raw": "16:35 ФИЗИЧЕСКАЯ КУЛЬТУРА",
-   "segments": [
-    {
-     "groups": [],
-     "room": null,
-     "subgroup": "",
-     "teacher": null
-    }
-   ],
-   "start": "16:35",
-   "subject": "Физическая культура",
-   "subjectRaw": "",
-   "timeOverride": true
-  },
-  {
    "audience": "groups",
    "cell": "U4",
    "date": "2026-12-19",
@@ -18043,32 +18017,6 @@
    "subject": "Зачет смад",
    "subjectRaw": "ЗАЧЕТ СМАД",
    "timeOverride": false
-  },
-  {
-   "audience": "stream",
-   "cell": "X12",
-   "date": "2026-12-22",
-   "end": "17:15",
-   "flags": {
-    "conflict": false
-   },
-   "id": "762366a5f885",
-   "kind": "other",
-   "lessonKey": "b34bc961590e",
-   "pair": 5,
-   "raw": "16:35 ЗАЧЕТ ФИЗИЧЕСКАЯ КУЛЬТУРА",
-   "segments": [
-    {
-     "groups": [],
-     "room": null,
-     "subgroup": "",
-     "teacher": null
-    }
-   ],
-   "start": "16:35",
-   "subject": "Зачет физическая культура",
-   "subjectRaw": "ЗАЧЕТ ФИЗИЧЕСКАЯ КУЛЬТУРА",
-   "timeOverride": true
   },
   {
    "audience": "stream",
@@ -18675,7 +18623,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 554,
+  "cells": 552,
   "dateRanges": [
    [
     "2026-09-01",
@@ -18804,8 +18752,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "241C7DA5F293739644B920069EA678976F24F6F2",
-  "mtime": 1795893404,
+  "hash": "0C204A7E34420A49B0F384C0F2B001BC79568A1A",
+  "mtime": 1796024886,
   "name": "2_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "2 курс_СЕНТЯБРЬ_26, 2 курс_ОКТЯБРЬ_26, 2 курс_НОЯБРЬ_26, 2 курс_ДЕКАБРЬ_26 ",
