@@ -1,6 +1,6 @@
 {
  "course": 4,
- "generatedAt": "2026-11-28T19:14:45+00:00",
+ "generatedAt": "2026-11-30T07:13:20+00:00",
  "groups": [
   1,
   2,
@@ -10553,32 +10553,6 @@
   },
   {
    "audience": "stream",
-   "cell": "J10",
-   "date": "2026-12-08",
-   "end": "15:40",
-   "flags": {
-    "conflict": false
-   },
-   "id": "3fa951f9e8ef",
-   "kind": "lecture",
-   "lessonKey": "f3c8e930e1a6",
-   "pair": 4,
-   "raw": "ЛЕКЦИЯ ЭКОНОМИКА ТРУДА Починкин Д.В. 302",
-   "segments": [
-    {
-     "groups": [],
-     "room": "302",
-     "subgroup": "",
-     "teacher": "Починкин Д.В."
-    }
-   ],
-   "start": "14:10",
-   "subject": "Экономика труда",
-   "subjectRaw": "ЭКОНОМИКА ТРУДА",
-   "timeOverride": false
-  },
-  {
-   "audience": "stream",
    "cell": "J12",
    "date": "2026-12-08",
    "end": "17:15",
@@ -11383,32 +11357,6 @@
    "start": "12:25",
    "subject": "Теория отраслевых рынков",
    "subjectRaw": "ТЕОРИЯ ОТРАСЛЕВЫХ РЫНКОВ",
-   "timeOverride": false
-  },
-  {
-   "audience": "stream",
-   "cell": "Q10",
-   "date": "2026-12-15",
-   "end": "15:40",
-   "flags": {
-    "conflict": false
-   },
-   "id": "1a78031fbef9",
-   "kind": "lecture",
-   "lessonKey": "51af740c1e1e",
-   "pair": 4,
-   "raw": "ЛЕКЦИЯ ЭКОНОМИКА ТРУДА Починкин Д.В. 302",
-   "segments": [
-    {
-     "groups": [],
-     "room": "302",
-     "subgroup": "",
-     "teacher": "Починкин Д.В."
-    }
-   ],
-   "start": "14:10",
-   "subject": "Экономика труда",
-   "subjectRaw": "ЭКОНОМИКА ТРУДА",
    "timeOverride": false
   },
   {
@@ -12867,7 +12815,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 406,
+  "cells": 404,
   "dateRanges": [
    [
     "2026-09-01",
@@ -12996,8 +12944,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "E06C72231A44DC8F9E4422202BCF52CB5E1CD35A",
-  "mtime": 1795893188,
+  "hash": "160956949B5274853A9527A4A48FDEB1D4E27816",
+  "mtime": 1796022736,
   "name": "4_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "4 курс_СЕНТЯБРЬ_26, 4 курс_ОКТЯБРЬ_26, 4 курс_НОЯБРЬ_26, 4 курс_ДЕКАБРЬ_26 ",
