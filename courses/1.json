@@ -1,6 +1,6 @@
 {
  "course": 1,
- "generatedAt": "2026-11-30T07:53:23+00:00",
+ "generatedAt": "2026-12-01T08:23:09+00:00",
  "groups": [
   1,
   2,
@@ -14531,34 +14531,6 @@
    "timeOverride": false
   },
   {
-   "audience": "groups",
-   "cell": "Q9",
-   "date": "2026-12-15",
-   "end": "13:55",
-   "flags": {
-    "conflict": false
-   },
-   "id": "aacbe6a3baea",
-   "kind": "seminar",
-   "lessonKey": "1efd4c22eab6",
-   "pair": 3,
-   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 2 гр. Мироненкова М.В. 403",
-   "segments": [
-    {
-     "groups": [
-      2
-     ],
-     "room": "403",
-     "subgroup": "",
-     "teacher": "Мироненкова М.В."
-    }
-   ],
-   "start": "12:25",
-   "subject": "Введение в общую экономическую теорию",
-   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
-   "timeOverride": false
-  },
-  {
    "audience": "stream",
    "cell": "Q10",
    "date": "2026-12-15",
@@ -14820,6 +14792,34 @@
    "start": "15:45",
    "subject": "Искусственный интеллект: наука и образование",
    "subjectRaw": "Искуственный интелект наука и образование",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "S5",
+   "date": "2026-12-17",
+   "end": "10:30",
+   "flags": {
+    "conflict": false
+   },
+   "id": "79438df7c1e5",
+   "kind": "seminar",
+   "lessonKey": "ce9006377fa5",
+   "pair": 1,
+   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 2 гр. Мироненкова М.В. 403",
+   "segments": [
+    {
+     "groups": [
+      2
+     ],
+     "room": "403",
+     "subgroup": "",
+     "teacher": "Мироненкова М.В."
+    }
+   ],
+   "start": "09:00",
+   "subject": "Введение в общую экономическую теорию",
+   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
    "timeOverride": false
   },
   {
@@ -15918,8 +15918,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "1FE50A17AB45C78E657039176E5A19E936D36969",
-  "mtime": 1796024918,
+  "hash": "636E94C0C4D059F3C063860D582D7E20585AA494",
+  "mtime": 1796113157,
   "name": "1_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "1 курс_СЕНТЯБРЬ_26, 1 курс_ОКТЯБРЬ_26, 1 курс_НОЯБРЬ_26, 1 курс_ДЕКАБРЬ_26 ",
