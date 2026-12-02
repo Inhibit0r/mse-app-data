@@ -1,6 +1,6 @@
 {
  "course": 4,
- "generatedAt": "2026-12-02T12:40:46+00:00",
+ "generatedAt": "2026-12-02T12:45:47+00:00",
  "groups": [
   1,
   2,
@@ -9980,6 +9980,36 @@
   },
   {
    "audience": "groups",
+   "cell": "E8",
+   "date": "2026-12-03",
+   "end": "13:55",
+   "flags": {
+    "conflict": false
+   },
+   "id": "a6f80153877a",
+   "kind": "seminar",
+   "lessonKey": "e23ea67b7b8b",
+   "pair": 3,
+   "raw": "СЗ ТОР 2,3,4 гр. Аванесова И.Б. 302",
+   "segments": [
+    {
+     "groups": [
+      2,
+      3,
+      4
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Аванесова И.Б."
+    }
+   ],
+   "start": "12:25",
+   "subject": "Теория отраслевых рынков",
+   "subjectRaw": "ТОР",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
    "cell": "E10",
    "date": "2026-12-03",
    "end": "15:40",
@@ -10995,36 +11025,6 @@
    "start": "14:10",
    "subject": "Экономическая политика",
    "subjectRaw": "ЭКОНОМИЧЕСКАЯ ПОЛИТИКА",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
-   "cell": "M12",
-   "date": "2026-12-11",
-   "end": "17:15",
-   "flags": {
-    "conflict": false
-   },
-   "id": "a19418f5c679",
-   "kind": "seminar",
-   "lessonKey": "55b85d336cea",
-   "pair": 5,
-   "raw": "СЗ ТОР 2,3,4 гр. Аванесова И.Б. 302",
-   "segments": [
-    {
-     "groups": [
-      2,
-      3,
-      4
-     ],
-     "room": "302",
-     "subgroup": "",
-     "teacher": "Аванесова И.Б."
-    }
-   ],
-   "start": "15:45",
-   "subject": "Теория отраслевых рынков",
-   "subjectRaw": "ТОР",
    "timeOverride": false
   },
   {
@@ -12886,8 +12886,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "BD5A4F3F1181E9E85284228742813F5FE75D6930",
-  "mtime": 1796215136,
+  "hash": "C76FD0CC1BA1E12BA56969E7CF1B4DABE5F209C7",
+  "mtime": 1796215406,
   "name": "4_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "4 курс_СЕНТЯБРЬ_26, 4 курс_ОКТЯБРЬ_26, 4 курс_НОЯБРЬ_26, 4 курс_ДЕКАБРЬ_26 ",
