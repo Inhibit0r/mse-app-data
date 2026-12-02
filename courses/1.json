@@ -1,6 +1,6 @@
 {
  "course": 1,
- "generatedAt": "2026-12-01T08:23:09+00:00",
+ "generatedAt": "2026-12-02T08:14:44+00:00",
  "groups": [
   1,
   2,
@@ -13164,22 +13164,22 @@
    "flags": {
     "conflict": false
    },
-   "id": "d4b1ea7c5cd5",
+   "id": "ce4f07e291c3",
    "kind": "lecture",
-   "lessonKey": "32fd14226f2f",
+   "lessonKey": "5d56efcf23e0",
    "pair": 2,
-   "raw": "ЛЕКЦИЯ ЛИНЕЙНАЯ АЛГЕБРА Попеленский Ф. Ю. 302",
+   "raw": "ЛЕКЦИЯ ВВЕДЕНИЕ В ЭКОНОМИКУ Некипелов А. Д. 302",
    "segments": [
     {
      "groups": [],
      "room": "302",
      "subgroup": "",
-     "teacher": "Попеленский Ф.Ю."
+     "teacher": "Некипелов А.Д."
     }
    ],
    "start": "10:40",
-   "subject": "Линейная алгебра",
-   "subjectRaw": "ЛИНЕЙНАЯ АЛГЕБРА",
+   "subject": "Введение в экономику",
+   "subjectRaw": "ВВЕДЕНИЕ В ЭКОНОМИКУ",
    "timeOverride": false
   },
   {
@@ -13418,22 +13418,22 @@
    "flags": {
     "conflict": false
    },
-   "id": "b20b34c95293",
+   "id": "cd5ec2eed473",
    "kind": "lecture",
-   "lessonKey": "1b55d0ff92be",
+   "lessonKey": "71cce9f92088",
    "pair": 2,
-   "raw": "ЛЕКЦИЯ ВВЕДЕНИЕ В ЭКОНОМИКУ Некипелов А. Д. 302",
+   "raw": "ЛЕКЦИЯ ЛИНЕЙНАЯ АЛГЕБРА Попеленский Ф. Ю. 302",
    "segments": [
     {
      "groups": [],
      "room": "302",
      "subgroup": "",
-     "teacher": "Некипелов А.Д."
+     "teacher": "Попеленский Ф.Ю."
     }
    ],
    "start": "10:40",
-   "subject": "Введение в экономику",
-   "subjectRaw": "ВВЕДЕНИЕ В ЭКОНОМИКУ",
+   "subject": "Линейная алгебра",
+   "subjectRaw": "ЛИНЕЙНАЯ АЛГЕБРА",
    "timeOverride": false
   },
   {
@@ -15918,8 +15918,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "636E94C0C4D059F3C063860D582D7E20585AA494",
-  "mtime": 1796113157,
+  "hash": "920C9E7DF79A1FDA1C6D945EEDFCFFFBF8F6485A",
+  "mtime": 1796199041,
   "name": "1_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "1 курс_СЕНТЯБРЬ_26, 1 курс_ОКТЯБРЬ_26, 1 курс_НОЯБРЬ_26, 1 курс_ДЕКАБРЬ_26 ",
