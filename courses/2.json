@@ -1,6 +1,6 @@
 {
  "course": 2,
- "generatedAt": "2026-12-02T08:54:47+00:00",
+ "generatedAt": "2026-12-02T08:59:48+00:00",
  "groups": [
   1,
   2,
@@ -16174,42 +16174,6 @@
   },
   {
    "audience": "groups",
-   "cell": "K7",
-   "date": "2026-12-09",
-   "end": "12:10",
-   "flags": {
-    "conflict": false
-   },
-   "id": "b28e9dfd0a9e",
-   "kind": "seminar",
-   "lessonKey": "d5bb44b47f68",
-   "pair": 2,
-   "raw": "СЗ ЭК.ПРИРОДОПОЛЬ-ИЯ 3 гр. Никоноров С.М. 302 4гр. Лобанова Е.О. 404",
-   "segments": [
-    {
-     "groups": [
-      3
-     ],
-     "room": "302",
-     "subgroup": "",
-     "teacher": "Никоноров С.М."
-    },
-    {
-     "groups": [
-      4
-     ],
-     "room": "404",
-     "subgroup": "",
-     "teacher": "Лобанова Е.О."
-    }
-   ],
-   "start": "10:40",
-   "subject": "Экономика природопользования",
-   "subjectRaw": "ЭК.ПРИРОДОПОЛЬ-ИЯ",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
    "cell": "K8",
    "date": "2026-12-09",
    "end": "13:55",
@@ -16262,34 +16226,6 @@
    "start": "12:25",
    "subject": "Международные экономические отношения",
    "subjectRaw": "МЭО",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
-   "cell": "K9",
-   "date": "2026-12-09",
-   "end": "13:55",
-   "flags": {
-    "conflict": false
-   },
-   "id": "3139227cb859",
-   "kind": "seminar",
-   "lessonKey": "7b8973a8a8aa",
-   "pair": 3,
-   "raw": "СЗ ЭК.ПРИРОДОПОЛЬ-ИЯ 1 гр. Никоноров С.М. 302",
-   "segments": [
-    {
-     "groups": [
-      1
-     ],
-     "room": "302",
-     "subgroup": "",
-     "teacher": "Никоноров С.М."
-    }
-   ],
-   "start": "12:25",
-   "subject": "Экономика природопользования",
-   "subjectRaw": "ЭК.ПРИРОДОПОЛЬ-ИЯ",
    "timeOverride": false
   },
   {
@@ -18539,7 +18475,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 551,
+  "cells": 549,
   "dateRanges": [
    [
     "2026-09-01",
@@ -18668,8 +18604,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "9EEB85A24D008249D0B5D081804225616271EFDA",
-  "mtime": 1796201601,
+  "hash": "71FFCBD29A110ED6AEAC843814522AE711523DD5",
+  "mtime": 1796201901,
   "name": "2_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "2 курс_СЕНТЯБРЬ_26, 2 курс_ОКТЯБРЬ_26, 2 курс_НОЯБРЬ_26, 2 курс_ДЕКАБРЬ_26 ",
