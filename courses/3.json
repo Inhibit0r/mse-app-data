@@ -1,6 +1,6 @@
 {
  "course": 3,
- "generatedAt": "2026-12-02T09:09:49+00:00",
+ "generatedAt": "2026-12-02T12:40:46+00:00",
  "groups": [
   1,
   2,
@@ -13571,35 +13571,6 @@
    "timeOverride": false
   },
   {
-   "audience": "groups",
-   "cell": "E11",
-   "date": "2026-12-03",
-   "end": "15:40",
-   "flags": {
-    "conflict": false
-   },
-   "id": "400e30e4503e",
-   "kind": "seminar",
-   "lessonKey": "2f18c4e403ff",
-   "pair": 4,
-   "raw": "СЗ ТПЭП 1,2 гр. Починкин Д.В. 404",
-   "segments": [
-    {
-     "groups": [
-      1,
-      2
-     ],
-     "room": "404",
-     "subgroup": "",
-     "teacher": "Починкин Д.В."
-    }
-   ],
-   "start": "14:10",
-   "subject": "ТПЭП",
-   "subjectRaw": "ТПЭП",
-   "timeOverride": false
-  },
-  {
    "audience": "personal",
    "cell": "E13",
    "date": "2026-12-03",
@@ -16724,8 +16695,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "93D6F52BB0C5A41F3A13B1DB0BC0E253637A58DE",
-  "mtime": 1796202531,
+  "hash": "0BEF086120E9CC781A69DDB78F6E958B1A9EA9F4",
+  "mtime": 1796215197,
   "name": "3_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "3 курс_СЕНТЯБРЬ_26, 3 курс_ОКТЯБРЬ_26, 3 курс_НОЯБРЬ_26, 3 курс_ДЕКАБРЬ_26 ",

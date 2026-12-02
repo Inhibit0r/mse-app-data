@@ -1,6 +1,6 @@
 {
  "course": 4,
- "generatedAt": "2026-12-02T09:14:54+00:00",
+ "generatedAt": "2026-12-02T12:40:46+00:00",
  "groups": [
   1,
   2,
@@ -9951,35 +9951,6 @@
   },
   {
    "audience": "groups",
-   "cell": "E6",
-   "date": "2026-12-03",
-   "end": "12:10",
-   "flags": {
-    "conflict": false
-   },
-   "id": "bcabbbb273b8",
-   "kind": "seminar",
-   "lessonKey": "09195de5c9f7",
-   "pair": 2,
-   "raw": "СЗ ЭКОНОМИКА ТРУДА 1,4 гр. Починкин Д.В. 302",
-   "segments": [
-    {
-     "groups": [
-      1,
-      4
-     ],
-     "room": "302",
-     "subgroup": "",
-     "teacher": "Починкин Д.В."
-    }
-   ],
-   "start": "10:40",
-   "subject": "Экономика труда",
-   "subjectRaw": "ЭКОНОМИКА ТРУДА",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
    "cell": "E7",
    "date": "2026-12-03",
    "end": "12:10",
@@ -10005,35 +9976,6 @@
    "start": "10:40",
    "subject": "Анализ II",
    "subjectRaw": "АНАЛИЗ - II",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
-   "cell": "E8",
-   "date": "2026-12-03",
-   "end": "13:55",
-   "flags": {
-    "conflict": false
-   },
-   "id": "b090b268cb80",
-   "kind": "seminar",
-   "lessonKey": "9a36896e1e6a",
-   "pair": 3,
-   "raw": "СЗ ЭКОНОМИКА ТРУДА 2,3 гр. Починкин Д.В. 309",
-   "segments": [
-    {
-     "groups": [
-      2,
-      3
-     ],
-     "room": "309",
-     "subgroup": "",
-     "teacher": "Починкин Д.В."
-    }
-   ],
-   "start": "12:25",
-   "subject": "Экономика труда",
-   "subjectRaw": "ЭКОНОМИКА ТРУДА",
    "timeOverride": false
   },
   {
@@ -10064,32 +10006,6 @@
    "subject": "Анализ II",
    "subjectRaw": "АНАЛИЗ - II",
    "timeOverride": false
-  },
-  {
-   "audience": "personal",
-   "cell": "E14",
-   "date": "2026-12-03",
-   "end": "18:50",
-   "flags": {
-    "conflict": false
-   },
-   "id": "e9483a847358",
-   "kind": "retake",
-   "lessonKey": "d730c9ad9e6b",
-   "pair": 6,
-   "raw": "15:45 ПЕРЕСДАЧА ТПЭП Яковлев А.А. Починкин Д.В. 404",
-   "segments": [
-    {
-     "groups": [],
-     "room": "404",
-     "subgroup": "",
-     "teacher": "Яковлев А.А., Починкин Д.В."
-    }
-   ],
-   "start": "15:45",
-   "subject": "ТПЭП",
-   "subjectRaw": "ТПЭП",
-   "timeOverride": true
   },
   {
    "audience": "groups",
@@ -10472,6 +10388,32 @@
    "subject": "Военная кафедра",
    "subjectRaw": "",
    "timeOverride": false
+  },
+  {
+   "audience": "personal",
+   "cell": "I14",
+   "date": "2026-12-07",
+   "end": null,
+   "flags": {
+    "conflict": false
+   },
+   "id": "9b35da0cab20",
+   "kind": "retake",
+   "lessonKey": "fc496e484c22",
+   "pair": 5,
+   "raw": "15:45 ПЕРЕСДАЧА ТПЭП Яковлев А.А. Починкин Д.В. 404",
+   "segments": [
+    {
+     "groups": [],
+     "room": "404",
+     "subgroup": "",
+     "teacher": "Яковлев А.А., Починкин Д.В."
+    }
+   ],
+   "start": "15:45",
+   "subject": "ТПЭП",
+   "subjectRaw": "ТПЭП",
+   "timeOverride": true
   },
   {
    "audience": "stream",
@@ -12815,7 +12757,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 404,
+  "cells": 402,
   "dateRanges": [
    [
     "2026-09-01",
@@ -12944,8 +12886,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "35FB08E750E6B0311C6938A38170009C7B34FD77",
-  "mtime": 1796202673,
+  "hash": "BD5A4F3F1181E9E85284228742813F5FE75D6930",
+  "mtime": 1796215136,
   "name": "4_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "4 курс_СЕНТЯБРЬ_26, 4 курс_ОКТЯБРЬ_26, 4 курс_НОЯБРЬ_26, 4 курс_ДЕКАБРЬ_26 ",
