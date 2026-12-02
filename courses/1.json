@@ -1,6 +1,6 @@
 {
  "course": 1,
- "generatedAt": "2026-12-02T08:54:47+00:00",
+ "generatedAt": "2026-12-02T11:50:21+00:00",
  "groups": [
   1,
   2,
@@ -13411,29 +13411,31 @@
    "timeOverride": false
   },
   {
-   "audience": "stream",
+   "audience": "groups",
    "cell": "J6",
    "date": "2026-12-08",
    "end": "12:10",
    "flags": {
     "conflict": false
    },
-   "id": "cd5ec2eed473",
-   "kind": "lecture",
-   "lessonKey": "71cce9f92088",
+   "id": "8c9217b83a76",
+   "kind": "seminar",
+   "lessonKey": "4148d420d79f",
    "pair": 2,
-   "raw": "ЛЕКЦИЯ ЛИНЕЙНАЯ АЛГЕБРА Попеленский Ф. Ю. 302",
+   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 1 гр. Кочетовская О.С. 403",
    "segments": [
     {
-     "groups": [],
-     "room": "302",
+     "groups": [
+      1
+     ],
+     "room": "403",
      "subgroup": "",
-     "teacher": "Попеленский Ф.Ю."
+     "teacher": "Кочетовская О.С."
     }
    ],
    "start": "10:40",
-   "subject": "Линейная алгебра",
-   "subjectRaw": "ЛИНЕЙНАЯ АЛГЕБРА",
+   "subject": "Введение в общую экономическую теорию",
+   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
    "timeOverride": false
   },
   {
@@ -13560,22 +13562,22 @@
    "flags": {
     "conflict": false
    },
-   "id": "4bbea56fac32",
+   "id": "8f6dc1448947",
    "kind": "lecture",
-   "lessonKey": "92eee8089316",
+   "lessonKey": "cf022c671829",
    "pair": 2,
-   "raw": "ЛЕКЦИЯ ПСИХОЛОГИЯ И ЭКОНОМИЧЕСКОЕ ПОВЕДЕНИЕ Белоусова В.В. 302",
+   "raw": "ЛЕКЦИЯ ЛИНЕЙНАЯ АЛГЕБРА Попеленский Ф. Ю. 302",
    "segments": [
     {
      "groups": [],
      "room": "302",
      "subgroup": "",
-     "teacher": "Белоусова В.В."
+     "teacher": "Попеленский Ф.Ю."
     }
    ],
    "start": "10:40",
-   "subject": "Психология и экономическое поведение",
-   "subjectRaw": "ПСИХОЛОГИЯ И ЭКОНОМИЧЕСКОЕ ПОВЕДЕНИЕ",
+   "subject": "Линейная алгебра",
+   "subjectRaw": "ЛИНЕЙНАЯ АЛГЕБРА",
    "timeOverride": false
   },
   {
@@ -13993,31 +13995,29 @@
    "timeOverride": true
   },
   {
-   "audience": "groups",
-   "cell": "M5",
+   "audience": "stream",
+   "cell": "M4",
    "date": "2026-12-11",
    "end": "10:30",
    "flags": {
     "conflict": false
    },
-   "id": "ead2fce39b8a",
-   "kind": "seminar",
-   "lessonKey": "8240919a9a73",
+   "id": "f54d631f7c57",
+   "kind": "lecture",
+   "lessonKey": "c6b4b3bd4fd8",
    "pair": 1,
-   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 1 гр. Кочетовская О.С. 403",
+   "raw": "ЛЕКЦИЯ ПСИХОЛОГИЯ И ЭКОНОМИЧЕСКОЕ ПОВЕДЕНИЕ Белоусова В.В. 302",
    "segments": [
     {
-     "groups": [
-      1
-     ],
-     "room": "403",
+     "groups": [],
+     "room": "302",
      "subgroup": "",
-     "teacher": "Кочетовская О.С."
+     "teacher": "Белоусова В.В."
     }
    ],
    "start": "09:00",
-   "subject": "Введение в общую экономическую теорию",
-   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
+   "subject": "Психология и экономическое поведение",
+   "subjectRaw": "ПСИХОЛОГИЯ И ЭКОНОМИЧЕСКОЕ ПОВЕДЕНИЕ",
    "timeOverride": false
   },
   {
@@ -15918,8 +15918,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "960E40FBA908B9A2C67884930D79AD6A0143BF70",
-  "mtime": 1796201587,
+  "hash": "24C81AE9F3BF3EBA400B43EF74D26CBDEDEB63C0",
+  "mtime": 1796212195,
   "name": "1_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "1 курс_СЕНТЯБРЬ_26, 1 курс_ОКТЯБРЬ_26, 1 курс_НОЯБРЬ_26, 1 курс_ДЕКАБРЬ_26 ",
