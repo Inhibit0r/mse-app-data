@@ -1,6 +1,6 @@
 {
  "course": 1,
- "generatedAt": "2026-12-02T11:55:21+00:00",
+ "generatedAt": "2026-12-02T12:00:22+00:00",
  "groups": [
   1,
   2,
@@ -13634,6 +13634,34 @@
   },
   {
    "audience": "groups",
+   "cell": "K9",
+   "date": "2026-12-09",
+   "end": "13:55",
+   "flags": {
+    "conflict": false
+   },
+   "id": "abeb5383031c",
+   "kind": "seminar",
+   "lessonKey": "44d8174399a5",
+   "pair": 3,
+   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 3 гр. Лобанова Е.О. 404",
+   "segments": [
+    {
+     "groups": [
+      3
+     ],
+     "room": "404",
+     "subgroup": "",
+     "teacher": "Лобанова Е.О."
+    }
+   ],
+   "start": "12:25",
+   "subject": "Введение в общую экономическую теорию",
+   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
    "cell": "K10",
    "date": "2026-12-09",
    "end": "15:40",
@@ -13710,6 +13738,34 @@
    "start": "14:10",
    "subject": "Экономическая география",
    "subjectRaw": "ЭК. география",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "K11",
+   "date": "2026-12-09",
+   "end": "15:40",
+   "flags": {
+    "conflict": false
+   },
+   "id": "b1f9c8952d66",
+   "kind": "seminar",
+   "lessonKey": "66b8ddacee7b",
+   "pair": 4,
+   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 4 гр. Лобанова Е.О. 404",
+   "segments": [
+    {
+     "groups": [
+      4
+     ],
+     "room": "404",
+     "subgroup": "",
+     "teacher": "Лобанова Е.О."
+    }
+   ],
+   "start": "14:10",
+   "subject": "Введение в общую экономическую теорию",
+   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
    "timeOverride": false
   },
   {
@@ -13970,34 +14026,6 @@
    "flags": {
     "conflict": false
    },
-   "id": "29ed449baddc",
-   "kind": "seminar",
-   "lessonKey": "6a2616f3e825",
-   "pair": 2,
-   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 3 гр. Лобанова Е.О. 404",
-   "segments": [
-    {
-     "groups": [
-      3
-     ],
-     "room": "404",
-     "subgroup": "",
-     "teacher": "Лобанова Е.О."
-    }
-   ],
-   "start": "10:40",
-   "subject": "Введение в общую экономическую теорию",
-   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
-   "cell": "M6",
-   "date": "2026-12-11",
-   "end": "12:10",
-   "flags": {
-    "conflict": false
-   },
    "id": "15d6eb333ee9",
    "kind": "seminar",
    "lessonKey": "aa070379177f",
@@ -14053,35 +14081,7 @@
    "date": "2026-12-11",
    "end": "13:55",
    "flags": {
-    "conflict": true
-   },
-   "id": "ab6c3b36e93c",
-   "kind": "seminar",
-   "lessonKey": "b51c2a287887",
-   "pair": 3,
-   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 4 гр. Лобанова Е.О. 404",
-   "segments": [
-    {
-     "groups": [
-      4
-     ],
-     "room": "404",
-     "subgroup": "",
-     "teacher": "Лобанова Е.О."
-    }
-   ],
-   "start": "12:25",
-   "subject": "Введение в общую экономическую теорию",
-   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
-   "cell": "M8",
-   "date": "2026-12-11",
-   "end": "13:55",
-   "flags": {
-    "conflict": true
+    "conflict": false
    },
    "id": "cf57d2f715b0",
    "kind": "seminar",
@@ -15918,8 +15918,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "70AD0E8F8CDA8594DF0B994185DEEAD10079FAB8",
-  "mtime": 1796212486,
+  "hash": "329D7A6E1F3670B47992EC6D0243AD0363B4A5D5",
+  "mtime": 1796212799,
   "name": "1_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "1 курс_СЕНТЯБРЬ_26, 1 курс_ОКТЯБРЬ_26, 1 курс_НОЯБРЬ_26, 1 курс_ДЕКАБРЬ_26 ",
@@ -15932,14 +15932,6 @@
    ],
    "code": "unplaced",
    "message": "текст вне сетки в ячейке AU4 листа «1 курс_ДЕКАБРЬ_26 »: 9:00 ЭКЗАМЕН ИСТОРИЯ РОССИИ ЩЕРБАКОВА Е.И. МОЙСА Н.И. 113"
-  },
-  {
-   "cells": [
-    "M8",
-    "M8"
-   ],
-   "code": "conflict",
-   "message": "конфликт групп 2026-12-11 пара 3: группа 4 в двух парах"
   }
  ]
 }
