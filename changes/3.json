@@ -3,6 +3,21 @@
  "events": [
   {
    "date": "2026-12-03",
+   "detectedAt": "2026-12-02T12:50:48+00:00",
+   "groups": [
+    1,
+    2
+   ],
+   "id": "138c8b7d75b2",
+   "kind": "seminar",
+   "lessonKey": "2f18c4e403ff",
+   "pair": 4,
+   "subject": "ТПЭП",
+   "text": "Чт 03.12, 4 пара: отменён Семинар ТПЭП (1, 2 гр.)",
+   "type": "cancelled"
+  },
+  {
+   "date": "2026-12-03",
    "detectedAt": "2026-11-28T19:34:47+00:00",
    "groups": [
     3,
