@@ -1,6 +1,6 @@
 {
  "course": 4,
- "generatedAt": "2026-12-02T07:34:41+00:00",
+ "generatedAt": "2026-12-02T07:39:41+00:00",
  "groups": [
   1,
   2,
@@ -10585,22 +10585,22 @@
    "flags": {
     "conflict": false
    },
-   "id": "aa414c72a7e8",
+   "id": "c3caf02967b6",
    "kind": "lecture",
-   "lessonKey": "c0a34edae317",
+   "lessonKey": "6adf460af8bc",
    "pair": 1,
-   "raw": "ЛЕКЦИЯ ФИНАНСЫ И КРЕДИТ Мусаев Р.А. 417",
+   "raw": "ЛЕКЦИЯ ФИНАНСЫ И КРЕДИТ Мусаев Р.А. Д",
    "segments": [
     {
      "groups": [],
-     "room": "417",
+     "room": null,
      "subgroup": "",
      "teacher": "Мусаев Р.А."
     }
    ],
    "start": "09:00",
-   "subject": "Финансы и кредит",
-   "subjectRaw": "ФИНАНСЫ И КРЕДИТ",
+   "subject": "Финансы и кредит д",
+   "subjectRaw": "ФИНАНСЫ И КРЕДИТ Д",
    "timeOverride": false
   },
   {
@@ -10647,18 +10647,18 @@
    "flags": {
     "conflict": false
    },
-   "id": "b072217aa238",
+   "id": "168e80660de4",
    "kind": "seminar",
    "lessonKey": "3021b57468de",
    "pair": 2,
-   "raw": "СЗ ФИНАНСЫ И КРЕДИТ 2,3 гр. Мусаев Р.А. 417",
+   "raw": "СЗ ФИНАНСЫ И КРЕДИТ 2,3 гр. Мусаев Р.А. Д",
    "segments": [
     {
      "groups": [
       2,
       3
      ],
-     "room": "417",
+     "room": null,
      "subgroup": "",
      "teacher": "Мусаев Р.А."
     }
@@ -10676,18 +10676,18 @@
    "flags": {
     "conflict": false
    },
-   "id": "0425eb48956c",
+   "id": "2826846ab8b9",
    "kind": "seminar",
    "lessonKey": "f7975428db25",
    "pair": 3,
-   "raw": "СЗ ФИНАНСЫ И КРЕДИТ 1,4 гр. Мусаев Р.А. 417",
+   "raw": "СЗ ФИНАНСЫ И КРЕДИТ 1,4 гр. Мусаев Р.А. Д",
    "segments": [
     {
      "groups": [
       1,
       4
      ],
-     "room": "417",
+     "room": null,
      "subgroup": "",
      "teacher": "Мусаев Р.А."
     }
@@ -12944,8 +12944,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "53B82DC8A43CFD32CFF013C60DBF9473B66F5DFB",
-  "mtime": 1796196730,
+  "hash": "5EE0602AC6699E27E338A58961076B3D72D2D98D",
+  "mtime": 1796197067,
   "name": "4_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "4 курс_СЕНТЯБРЬ_26, 4 курс_ОКТЯБРЬ_26, 4 курс_НОЯБРЬ_26, 4 курс_ДЕКАБРЬ_26 ",
