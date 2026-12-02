@@ -1,6 +1,6 @@
 {
  "course": 1,
- "generatedAt": "2026-12-02T11:50:21+00:00",
+ "generatedAt": "2026-12-02T11:55:21+00:00",
  "groups": [
   1,
   2,
@@ -13412,34 +13412,6 @@
   },
   {
    "audience": "groups",
-   "cell": "J6",
-   "date": "2026-12-08",
-   "end": "12:10",
-   "flags": {
-    "conflict": false
-   },
-   "id": "8c9217b83a76",
-   "kind": "seminar",
-   "lessonKey": "4148d420d79f",
-   "pair": 2,
-   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 1 гр. Кочетовская О.С. 403",
-   "segments": [
-    {
-     "groups": [
-      1
-     ],
-     "room": "403",
-     "subgroup": "",
-     "teacher": "Кочетовская О.С."
-    }
-   ],
-   "start": "10:40",
-   "subject": "Введение в общую экономическую теорию",
-   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
    "cell": "J8",
    "date": "2026-12-08",
    "end": "13:55",
@@ -13768,67 +13740,30 @@
   },
   {
    "audience": "groups",
-   "cell": "L4",
-   "date": "2026-12-10",
-   "end": "10:30",
-   "flags": {
-    "conflict": false
-   },
-   "id": "9b1b822f70e3",
-   "kind": "seminar",
-   "lessonKey": "2932c5b9a0ce",
-   "pair": 1,
-   "raw": "СЗ Психология и эконом поведение 2,4 гр. Белоусова В.В. 302",
-   "segments": [
-    {
-     "groups": [
-      2,
-      4
-     ],
-     "room": "302",
-     "subgroup": "",
-     "teacher": "Белоусова В.В."
-    }
-   ],
-   "start": "09:00",
-   "subject": "Психология и экономическое поведение",
-   "subjectRaw": "Психология и эконом поведение",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
    "cell": "L5",
    "date": "2026-12-10",
    "end": "10:30",
    "flags": {
     "conflict": false
    },
-   "id": "b3b1afc7e601",
+   "id": "9ec6791209ef",
    "kind": "seminar",
-   "lessonKey": "fa441d6350bb",
+   "lessonKey": "1e8cdef28124",
    "pair": 1,
-   "raw": "СЗ ИСТОРИЯ РОССИИ 1 гр. Щербакова Е. И. 402 3 гр. Мойса Н.И. 403",
+   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 1 гр. Кочетовская О.С. 403",
    "segments": [
     {
      "groups": [
       1
      ],
-     "room": "402",
-     "subgroup": "",
-     "teacher": "Щербакова Е.И."
-    },
-    {
-     "groups": [
-      3
-     ],
      "room": "403",
      "subgroup": "",
-     "teacher": "Мойса Н.И."
+     "teacher": "Кочетовская О.С."
     }
    ],
    "start": "09:00",
-   "subject": "История России",
-   "subjectRaw": "ИСТОРИЯ РОССИИ",
+   "subject": "Введение в общую экономическую теорию",
+   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
    "timeOverride": false
   },
   {
@@ -13875,25 +13810,32 @@
    "flags": {
     "conflict": false
    },
-   "id": "6dc95ad67fd5",
+   "id": "c97b4da21996",
    "kind": "seminar",
-   "lessonKey": "7dba9761f56e",
+   "lessonKey": "88c9610e9f0c",
    "pair": 2,
-   "raw": "СЗ Психология и эконом поведение 1,3гр. Белоусова В.В. 302",
+   "raw": "СЗ ИСТОРИЯ РОССИИ 1 гр. Щербакова Е. И. 404 3 гр. Мойса Н.И. 405",
    "segments": [
     {
      "groups": [
-      1,
+      1
+     ],
+     "room": "404",
+     "subgroup": "",
+     "teacher": "Щербакова Е.И."
+    },
+    {
+     "groups": [
       3
      ],
-     "room": "302",
+     "room": "405",
      "subgroup": "",
-     "teacher": "Белоусова В.В."
+     "teacher": "Мойса Н.И."
     }
    ],
    "start": "10:40",
-   "subject": "Психология и экономическое поведение",
-   "subjectRaw": "Психология и эконом поведение",
+   "subject": "История России",
+   "subjectRaw": "ИСТОРИЯ РОССИИ",
    "timeOverride": false
   },
   {
@@ -14050,6 +13992,35 @@
   },
   {
    "audience": "groups",
+   "cell": "M6",
+   "date": "2026-12-11",
+   "end": "12:10",
+   "flags": {
+    "conflict": false
+   },
+   "id": "15d6eb333ee9",
+   "kind": "seminar",
+   "lessonKey": "aa070379177f",
+   "pair": 2,
+   "raw": "СЗ Психология и эконом поведение 1,2 гр. Белоусова В.В. 302",
+   "segments": [
+    {
+     "groups": [
+      1,
+      2
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Белоусова В.В."
+    }
+   ],
+   "start": "10:40",
+   "subject": "Психология и экономическое поведение",
+   "subjectRaw": "Психология и эконом поведение",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
    "cell": "M7",
    "date": "2026-12-11",
    "end": "12:10",
@@ -14082,7 +14053,7 @@
    "date": "2026-12-11",
    "end": "13:55",
    "flags": {
-    "conflict": false
+    "conflict": true
    },
    "id": "ab6c3b36e93c",
    "kind": "seminar",
@@ -14102,6 +14073,35 @@
    "start": "12:25",
    "subject": "Введение в общую экономическую теорию",
    "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "M8",
+   "date": "2026-12-11",
+   "end": "13:55",
+   "flags": {
+    "conflict": true
+   },
+   "id": "cf57d2f715b0",
+   "kind": "seminar",
+   "lessonKey": "23c7027579eb",
+   "pair": 3,
+   "raw": "СЗ Психология и эконом поведение 3,4 гр. Белоусова В.В. 302",
+   "segments": [
+    {
+     "groups": [
+      3,
+      4
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Белоусова В.В."
+    }
+   ],
+   "start": "12:25",
+   "subject": "Психология и экономическое поведение",
+   "subjectRaw": "Психология и эконом поведение",
    "timeOverride": false
   },
   {
@@ -15789,7 +15789,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 487,
+  "cells": 485,
   "dateRanges": [
    [
     "2026-09-01",
@@ -15918,8 +15918,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "24C81AE9F3BF3EBA400B43EF74D26CBDEDEB63C0",
-  "mtime": 1796212195,
+  "hash": "70AD0E8F8CDA8594DF0B994185DEEAD10079FAB8",
+  "mtime": 1796212486,
   "name": "1_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "1 курс_СЕНТЯБРЬ_26, 1 курс_ОКТЯБРЬ_26, 1 курс_НОЯБРЬ_26, 1 курс_ДЕКАБРЬ_26 ",
@@ -15932,6 +15932,14 @@
    ],
    "code": "unplaced",
    "message": "текст вне сетки в ячейке AU4 листа «1 курс_ДЕКАБРЬ_26 »: 9:00 ЭКЗАМЕН ИСТОРИЯ РОССИИ ЩЕРБАКОВА Е.И. МОЙСА Н.И. 113"
+  },
+  {
+   "cells": [
+    "M8",
+    "M8"
+   ],
+   "code": "conflict",
+   "message": "конфликт групп 2026-12-11 пара 3: группа 4 в двух парах"
   }
  ]
 }
