@@ -1,6 +1,6 @@
 {
  "course": 3,
- "generatedAt": "2026-12-03T09:46:35+00:00",
+ "generatedAt": "2026-12-03T09:56:36+00:00",
  "groups": [
   1,
   2,
@@ -14447,6 +14447,58 @@
    "timeOverride": false
   },
   {
+   "audience": "personal",
+   "cell": "K10",
+   "date": "2026-12-09",
+   "end": "15:40",
+   "flags": {
+    "conflict": false
+   },
+   "id": "6b6fe7eb652b",
+   "kind": "mfk",
+   "lessonKey": "af1ed0ae249a",
+   "pair": 4,
+   "raw": "МФК",
+   "segments": [
+    {
+     "groups": [],
+     "room": null,
+     "subgroup": "",
+     "teacher": null
+    }
+   ],
+   "start": "14:10",
+   "subject": "Межфакультетские курсы",
+   "subjectRaw": "",
+   "timeOverride": false
+  },
+  {
+   "audience": "personal",
+   "cell": "K10",
+   "date": "2026-12-09",
+   "end": "17:15",
+   "flags": {
+    "conflict": false
+   },
+   "id": "6cbc1bc18705",
+   "kind": "mfk",
+   "lessonKey": "b2dbb9362b0b",
+   "pair": 5,
+   "raw": "МФК",
+   "segments": [
+    {
+     "groups": [],
+     "room": null,
+     "subgroup": "",
+     "teacher": null
+    }
+   ],
+   "start": "15:45",
+   "subject": "Межфакультетские курсы",
+   "subjectRaw": "",
+   "timeOverride": false
+  },
+  {
    "audience": "stream",
    "cell": "L4",
    "date": "2026-12-10",
@@ -16584,7 +16636,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 513,
+  "cells": 514,
   "dateRanges": [
    [
     "2026-09-01",
@@ -16713,8 +16765,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "591CAB309BE3AFC54302B3F08A144FA29A481288",
-  "mtime": 1796291175,
+  "hash": "ECBAEF7784E5F3978CA63CFE0FEB89C1D5A77844",
+  "mtime": 1796291524,
   "name": "3_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "3 курс_СЕНТЯБРЬ_26, 3 курс_ОКТЯБРЬ_26, 3 курс_НОЯБРЬ_26, 3 курс_ДЕКАБРЬ_26 ",
