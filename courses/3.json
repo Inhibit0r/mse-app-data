@@ -1,6 +1,6 @@
 {
  "course": 3,
- "generatedAt": "2026-12-02T12:40:46+00:00",
+ "generatedAt": "2026-12-03T09:31:34+00:00",
  "groups": [
   1,
   2,
@@ -15812,58 +15812,6 @@
    "timeOverride": false
   },
   {
-   "audience": "stream",
-   "cell": "U8",
-   "date": "2026-12-19",
-   "end": "13:55",
-   "flags": {
-    "conflict": false
-   },
-   "id": "3121c58513ec",
-   "kind": "other",
-   "lessonKey": "a351a6b55905",
-   "pair": 3,
-   "raw": "ЗАЧЕТ Налоги и налогообложение Наумова Т.А. 402",
-   "segments": [
-    {
-     "groups": [],
-     "room": "402",
-     "subgroup": "",
-     "teacher": "Наумова Т.А."
-    }
-   ],
-   "start": "12:25",
-   "subject": "Зачет налоги и налогообложение",
-   "subjectRaw": "ЗАЧЕТ Налоги и налогообложение",
-   "timeOverride": false
-  },
-  {
-   "audience": "stream",
-   "cell": "U10",
-   "date": "2026-12-19",
-   "end": "15:40",
-   "flags": {
-    "conflict": false
-   },
-   "id": "880a3951422e",
-   "kind": "other",
-   "lessonKey": "3c62415fe61f",
-   "pair": 4,
-   "raw": "ЗАЧЕТ Налоги и налогообложение Наумова Т.А. 402",
-   "segments": [
-    {
-     "groups": [],
-     "room": "402",
-     "subgroup": "",
-     "teacher": "Наумова Т.А."
-    }
-   ],
-   "start": "14:10",
-   "subject": "Зачет налоги и налогообложение",
-   "subjectRaw": "ЗАЧЕТ Налоги и налогообложение",
-   "timeOverride": false
-  },
-  {
    "audience": "groups",
    "cell": "W4",
    "date": "2026-12-21",
@@ -16243,6 +16191,58 @@
    "start": "12:25",
    "subject": "Зачет эконометрический практикум",
    "subjectRaw": "ЗАЧЕТ ЭКОНОМЕТРИЧЕСКИЙ ПРАКТИКУМ",
+   "timeOverride": false
+  },
+  {
+   "audience": "stream",
+   "cell": "Y10",
+   "date": "2026-12-23",
+   "end": "15:40",
+   "flags": {
+    "conflict": false
+   },
+   "id": "9d060e2855cb",
+   "kind": "other",
+   "lessonKey": "531de59bd5b1",
+   "pair": 4,
+   "raw": "ЗАЧЕТ Налоги и налогообложение Наумова Т.А. 402",
+   "segments": [
+    {
+     "groups": [],
+     "room": "402",
+     "subgroup": "",
+     "teacher": "Наумова Т.А."
+    }
+   ],
+   "start": "14:10",
+   "subject": "Зачет налоги и налогообложение",
+   "subjectRaw": "ЗАЧЕТ Налоги и налогообложение",
+   "timeOverride": false
+  },
+  {
+   "audience": "stream",
+   "cell": "Y12",
+   "date": "2026-12-23",
+   "end": "17:15",
+   "flags": {
+    "conflict": false
+   },
+   "id": "4b6959a38405",
+   "kind": "other",
+   "lessonKey": "22f68636ef84",
+   "pair": 5,
+   "raw": "ЗАЧЕТ Налоги и налогообложение Наумова Т.А. 402",
+   "segments": [
+    {
+     "groups": [],
+     "room": "402",
+     "subgroup": "",
+     "teacher": "Наумова Т.А."
+    }
+   ],
+   "start": "15:45",
+   "subject": "Зачет налоги и налогообложение",
+   "subjectRaw": "ЗАЧЕТ Налоги и налогообложение",
    "timeOverride": false
   },
   {
@@ -16695,8 +16695,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "0BEF086120E9CC781A69DDB78F6E958B1A9EA9F4",
-  "mtime": 1796215197,
+  "hash": "E1B58CE03C586C2C1805A41A3FCBCF91C3D0E4E6",
+  "mtime": 1796290279,
   "name": "3_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "3 курс_СЕНТЯБРЬ_26, 3 курс_ОКТЯБРЬ_26, 3 курс_НОЯБРЬ_26, 3 курс_ДЕКАБРЬ_26 ",
