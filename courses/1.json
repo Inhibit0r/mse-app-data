@@ -1,6 +1,6 @@
 {
  "course": 1,
- "generatedAt": "2026-12-02T12:50:48+00:00",
+ "generatedAt": "2026-12-03T07:45:27+00:00",
  "groups": [
   1,
   2,
@@ -14993,31 +14993,29 @@
    "timeOverride": true
   },
   {
-   "audience": "groups",
-   "cell": "T6",
+   "audience": "stream",
+   "cell": "T4",
    "date": "2026-12-18",
-   "end": "12:10",
+   "end": "10:30",
    "flags": {
     "conflict": false
    },
-   "id": "06d7613ea8f6",
-   "kind": "seminar",
-   "lessonKey": "82b4f77fa472",
-   "pair": 2,
-   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 3 гр. Лобанова Е.О. 404",
+   "id": "224f93b0f75c",
+   "kind": "other",
+   "lessonKey": "44b54160da0a",
+   "pair": 1,
+   "raw": "КОНТРОЛЬНАЯ РАБОТА ВВЕДЕНИЕ В ЭКОНОМИКУ Кочетовская О.С. Мироненкова М.В. Лобанова Е.О. 302",
    "segments": [
     {
-     "groups": [
-      3
-     ],
-     "room": "404",
+     "groups": [],
+     "room": "302",
      "subgroup": "",
-     "teacher": "Лобанова Е.О."
+     "teacher": "Кочетовская О.С."
     }
    ],
-   "start": "10:40",
-   "subject": "Введение в общую экономическую теорию",
-   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
+   "start": "09:00",
+   "subject": "Контрольная работа введение в экономику",
+   "subjectRaw": "КОНТРОЛЬНАЯ РАБОТА ВВЕДЕНИЕ В ЭКОНОМИКУ",
    "timeOverride": false
   },
   {
@@ -15046,34 +15044,6 @@
    "start": "10:40",
    "subject": "Зачет эк.информатика-I",
    "subjectRaw": "ЗАЧЕТ ЭК.ИНФОРМАТИКА-I",
-   "timeOverride": false
-  },
-  {
-   "audience": "groups",
-   "cell": "T8",
-   "date": "2026-12-18",
-   "end": "13:55",
-   "flags": {
-    "conflict": false
-   },
-   "id": "59a8afddd384",
-   "kind": "seminar",
-   "lessonKey": "34e7682178c0",
-   "pair": 3,
-   "raw": "СЗ ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю 4 гр. Лобанова Е.О. 404",
-   "segments": [
-    {
-     "groups": [
-      4
-     ],
-     "room": "404",
-     "subgroup": "",
-     "teacher": "Лобанова Е.О."
-    }
-   ],
-   "start": "12:25",
-   "subject": "Введение в общую экономическую теорию",
-   "subjectRaw": "ВВЕД-Е В ОБЩ ЭКОН ТЕО-Ю",
    "timeOverride": false
   },
   {
@@ -15789,7 +15759,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 485,
+  "cells": 484,
   "dateRanges": [
    [
     "2026-09-01",
@@ -15918,8 +15888,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "B69A7DCDA63F4D738CEB45FCF48C2FEA9C4B8D0B",
-  "mtime": 1796215738,
+  "hash": "DEA8011F8EDB52DDB205A286304F569CBB431E24",
+  "mtime": 1796283889,
   "name": "1_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "1 курс_СЕНТЯБРЬ_26, 1 курс_ОКТЯБРЬ_26, 1 курс_НОЯБРЬ_26, 1 курс_ДЕКАБРЬ_26 ",
