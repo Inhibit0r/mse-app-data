@@ -1,6 +1,6 @@
 {
  "course": 4,
- "generatedAt": "2026-12-03T09:56:36+00:00",
+ "generatedAt": "2026-12-03T10:01:39+00:00",
  "groups": [
   1,
   2,
@@ -10757,15 +10757,15 @@
    "flags": {
     "conflict": false
    },
-   "id": "c4f664b7ca83",
+   "id": "6bd869aec97e",
    "kind": "lecture",
    "lessonKey": "b96620f06835",
    "pair": 1,
-   "raw": "ЛЕКЦИЯ АНАЛИЗ-II Пепа Р.Ю. 308",
+   "raw": "ЛЕКЦИЯ АНАЛИЗ-II Пепа Р.Ю. 302",
    "segments": [
     {
      "groups": [],
-     "room": "308",
+     "room": "302",
      "subgroup": "",
      "teacher": "Пепа Р.Ю."
     }
@@ -10783,18 +10783,18 @@
    "flags": {
     "conflict": false
    },
-   "id": "00c97a57b23a",
+   "id": "947b3c57797e",
    "kind": "seminar",
    "lessonKey": "0153742ab4a8",
    "pair": 2,
-   "raw": "СЗ ЭКОНОМИКА ТРУДА 1,4 гр. Починкин Д.В. 309",
+   "raw": "СЗ ЭКОНОМИКА ТРУДА 1,4 гр. Починкин Д.В. 302",
    "segments": [
     {
      "groups": [
       1,
       4
      ],
-     "room": "309",
+     "room": "302",
      "subgroup": "",
      "teacher": "Починкин Д.В."
     }
@@ -10812,18 +10812,18 @@
    "flags": {
     "conflict": false
    },
-   "id": "f6968ba8da19",
+   "id": "0690b2dc2464",
    "kind": "seminar",
    "lessonKey": "66466c9eae43",
    "pair": 2,
-   "raw": "СЗ АНАЛИЗ - II 2,3 гр. Пепа Р.Ю. 113",
+   "raw": "СЗ АНАЛИЗ - II 2,3 гр. Пепа Р.Ю. 418",
    "segments": [
     {
      "groups": [
       2,
       3
      ],
-     "room": "113",
+     "room": "418",
      "subgroup": "",
      "teacher": "Пепа Р.Ю."
     }
@@ -10870,17 +10870,17 @@
    "flags": {
     "conflict": true
    },
-   "id": "d6f3e61b2a8d",
+   "id": "702aecaa603a",
    "kind": "seminar",
    "lessonKey": "7d56b73485dd",
    "pair": 3,
-   "raw": "СЗ ТОР 3 гр. Аванесова И.Б. 404",
+   "raw": "СЗ ТОР 3 гр. Аванесова И.Б. 113",
    "segments": [
     {
      "groups": [
       3
      ],
-     "room": "404",
+     "room": "113",
      "subgroup": "",
      "teacher": "Аванесова И.Б."
     }
@@ -10898,18 +10898,18 @@
    "flags": {
     "conflict": false
    },
-   "id": "481eabebce6b",
+   "id": "6b916da61268",
    "kind": "seminar",
    "lessonKey": "2705d47101cb",
    "pair": 4,
-   "raw": "СЗ АНАЛИЗ - II 1,4 гр. Пепа Р.Ю. 113",
+   "raw": "СЗ АНАЛИЗ - II 1,4 гр. Пепа Р.Ю. 418",
    "segments": [
     {
      "groups": [
       1,
       4
      ],
-     "room": "113",
+     "room": "418",
      "subgroup": "",
      "teacher": "Пепа Р.Ю."
     }
@@ -12886,8 +12886,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "CD3979B087F79ECA770D45ED9069E18384E67C45",
-  "mtime": 1796291534,
+  "hash": "77DA7D76FF31A92291211C7A10BA9054D1EBE0AC",
+  "mtime": 1796292069,
   "name": "4_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "4 курс_СЕНТЯБРЬ_26, 4 курс_ОКТЯБРЬ_26, 4 курс_НОЯБРЬ_26, 4 курс_ДЕКАБРЬ_26 ",
