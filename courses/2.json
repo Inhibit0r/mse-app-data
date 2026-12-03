@@ -1,6 +1,6 @@
 {
  "course": 2,
- "generatedAt": "2026-12-03T09:21:34+00:00",
+ "generatedAt": "2026-12-03T09:26:34+00:00",
  "groups": [
   1,
   2,
@@ -15715,6 +15715,34 @@
    "timeOverride": false
   },
   {
+   "audience": "groups",
+   "cell": "I7",
+   "date": "2026-12-07",
+   "end": "12:10",
+   "flags": {
+    "conflict": false
+   },
+   "id": "2507d8efce56",
+   "kind": "seminar",
+   "lessonKey": "a2fe538ceb74",
+   "pair": 2,
+   "raw": "СЗ МАКРОЭКОНОМИКА-I 3 гр. Кукушкин Д.С. 402",
+   "segments": [
+    {
+     "groups": [
+      3
+     ],
+     "room": "402",
+     "subgroup": "",
+     "teacher": "Кукушкин Д.С."
+    }
+   ],
+   "start": "10:40",
+   "subject": "Макроэкономика I",
+   "subjectRaw": "МАКРОЭКОНОМИКА-I",
+   "timeOverride": false
+  },
+  {
    "audience": "stream",
    "cell": "I8",
    "date": "2026-12-07",
@@ -15738,6 +15766,35 @@
    "start": "12:25",
    "subject": "Микроэкономика I",
    "subjectRaw": "МИКРОЭКОНОМИКА-I",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "I10",
+   "date": "2026-12-07",
+   "end": "15:40",
+   "flags": {
+    "conflict": false
+   },
+   "id": "aba41e3f898b",
+   "kind": "seminar",
+   "lessonKey": "c24d2843086b",
+   "pair": 4,
+   "raw": "СЗ МАКРОЭКОНОМИКА-I 2,4 гр Герелишина А.К.",
+   "segments": [
+    {
+     "groups": [
+      2,
+      4
+     ],
+     "room": null,
+     "subgroup": "",
+     "teacher": "Герелишина А.К."
+    }
+   ],
+   "start": "14:10",
+   "subject": "Макроэкономика I",
+   "subjectRaw": "МАКРОЭКОНОМИКА-I",
    "timeOverride": false
   },
   {
@@ -18475,7 +18532,7 @@
  },
  "schemaVersion": 1,
  "source": {
-  "cells": 549,
+  "cells": 551,
   "dateRanges": [
    [
     "2026-09-01",
@@ -18604,8 +18661,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "096B7BFC0EA2931F95C3E75FDF2E7737CE2341F9",
-  "mtime": 1796289530,
+  "hash": "26E6B3616C01E18BD7ECD6913914D4477EA1482E",
+  "mtime": 1796289991,
   "name": "2_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "2 курс_СЕНТЯБРЬ_26, 2 курс_ОКТЯБРЬ_26, 2 курс_НОЯБРЬ_26, 2 курс_ДЕКАБРЬ_26 ",
