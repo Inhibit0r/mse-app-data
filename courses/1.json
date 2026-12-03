@@ -1,6 +1,6 @@
 {
  "course": 1,
- "generatedAt": "2026-12-03T10:06:39+00:00",
+ "generatedAt": "2026-12-03T11:33:18+00:00",
  "groups": [
   1,
   2,
@@ -13508,17 +13508,17 @@
    "flags": {
     "conflict": false
    },
-   "id": "ad2509c4ace0",
+   "id": "a811c6544d06",
    "kind": "lecture",
    "lessonKey": "667666a54e77",
    "pair": 1,
-   "raw": "ЛЕКЦИЯ ИСТОРИЯ РОССИИ Щербакова Е.И. 302",
+   "raw": "ЛЕКЦИЯ ИСТОРИЯ РОССИИ Мойса Н.И. 302",
    "segments": [
     {
      "groups": [],
      "room": "302",
      "subgroup": "",
-     "teacher": "Щербакова Е.И."
+     "teacher": "Мойса Н.И."
     }
    ],
    "start": "09:00",
@@ -14196,17 +14196,17 @@
    "flags": {
     "conflict": false
    },
-   "id": "79b587bb45cf",
+   "id": "16d80e9f3833",
    "kind": "lecture",
    "lessonKey": "3b68743128dd",
    "pair": 1,
-   "raw": "ЛЕКЦИЯ ИСТОРИЯ РОССИИ Мойса Н.И. 302",
+   "raw": "ЛЕКЦИЯ ИСТОРИЯ РОССИИ Щербакова Е.И. 302",
    "segments": [
     {
      "groups": [],
      "room": "302",
      "subgroup": "",
-     "teacher": "Мойса Н.И."
+     "teacher": "Щербакова Е.И."
     }
    ],
    "start": "09:00",
@@ -14564,11 +14564,11 @@
    "flags": {
     "conflict": false
    },
-   "id": "c74736a744c1",
-   "kind": "lecture",
-   "lessonKey": "1c0ae286089b",
+   "id": "db2b06d0d62e",
+   "kind": "other",
+   "lessonKey": "851471a4c181",
    "pair": 1,
-   "raw": "ЛЕКЦИЯ ИСТОРИЯ РОССИИ Мойса Н.И. 302",
+   "raw": "КОНТРОЛЬНАЯ РАБОТА ИСТОРИЯ РОССИИ Мойса Н.И. 302",
    "segments": [
     {
      "groups": [],
@@ -14578,8 +14578,8 @@
     }
    ],
    "start": "09:00",
-   "subject": "История России",
-   "subjectRaw": "ИСТОРИЯ РОССИИ",
+   "subject": "Контрольная работа история россии",
+   "subjectRaw": "КОНТРОЛЬНАЯ РАБОТА ИСТОРИЯ РОССИИ",
    "timeOverride": false
   },
   {
@@ -14590,11 +14590,11 @@
    "flags": {
     "conflict": false
    },
-   "id": "b29149994b00",
-   "kind": "other",
-   "lessonKey": "8a69895d412a",
+   "id": "8ce71402bc91",
+   "kind": "lecture",
+   "lessonKey": "26a33b0a4479",
    "pair": 2,
-   "raw": "ЗАЧЕТ ЭК. ГЕОГРАФИЯ Гузенко И.С. 302",
+   "raw": "ЛЕКЦИЯ ЭК. ГЕОГРАФИЯ Гузенко И.С. 302",
    "segments": [
     {
      "groups": [],
@@ -14604,8 +14604,8 @@
     }
    ],
    "start": "10:40",
-   "subject": "Зачет ЭК. география",
-   "subjectRaw": "ЗАЧЕТ ЭК. ГЕОГРАФИЯ",
+   "subject": "Экономическая география",
+   "subjectRaw": "ЭК. ГЕОГРАФИЯ",
    "timeOverride": false
   },
   {
@@ -14668,11 +14668,11 @@
    "flags": {
     "conflict": false
    },
-   "id": "94164a63800e",
-   "kind": "other",
-   "lessonKey": "55ac428e4bdd",
+   "id": "e0e73fb062d6",
+   "kind": "seminar",
+   "lessonKey": "77fe1218b4d4",
    "pair": 3,
-   "raw": "ЗАЧЕТ ЭК. география 3 гр. Гузенко И.С. 405",
+   "raw": "СЗ ЭК. география 3 гр. Гузенко И.С. 405",
    "segments": [
     {
      "groups": [
@@ -14684,8 +14684,8 @@
     }
    ],
    "start": "12:25",
-   "subject": "Зачет ЭК. география",
-   "subjectRaw": "ЗАЧЕТ ЭК. география",
+   "subject": "Экономическая география",
+   "subjectRaw": "ЭК. география",
    "timeOverride": false
   },
   {
@@ -14748,11 +14748,11 @@
    "flags": {
     "conflict": false
    },
-   "id": "3c083deecee2",
-   "kind": "other",
-   "lessonKey": "c16f2962c955",
+   "id": "b62861ff81ef",
+   "kind": "seminar",
+   "lessonKey": "d4fb1c61efd5",
    "pair": 4,
-   "raw": "ЗАЧЕТ ЭК. география 4 гр. Гузенко И.С 405",
+   "raw": "СЗ ЭК. география 4 гр. Гузенко И.С 405",
    "segments": [
     {
      "groups": [
@@ -14764,8 +14764,8 @@
     }
    ],
    "start": "14:10",
-   "subject": "Зачет ЭК. география",
-   "subjectRaw": "ЗАЧЕТ ЭК. география",
+   "subject": "Экономическая география",
+   "subjectRaw": "ЭК. география",
    "timeOverride": false
   },
   {
@@ -15076,32 +15076,6 @@
   },
   {
    "audience": "stream",
-   "cell": "W4",
-   "date": "2026-12-21",
-   "end": "10:30",
-   "flags": {
-    "conflict": false
-   },
-   "id": "e77793ac6042",
-   "kind": "lecture",
-   "lessonKey": "8fbbb8e20a8e",
-   "pair": 1,
-   "raw": "ЛЕКЦИЯ ИСТОРИЯ РОССИИ Щербакова Е.И. 302",
-   "segments": [
-    {
-     "groups": [],
-     "room": "302",
-     "subgroup": "",
-     "teacher": "Щербакова Е.И."
-    }
-   ],
-   "start": "09:00",
-   "subject": "История России",
-   "subjectRaw": "ИСТОРИЯ РОССИИ",
-   "timeOverride": false
-  },
-  {
-   "audience": "stream",
    "cell": "W6",
    "date": "2026-12-21",
    "end": "12:10",
@@ -15390,22 +15364,22 @@
    "flags": {
     "conflict": false
    },
-   "id": "baed7a8a3068",
-   "kind": "lecture",
-   "lessonKey": "b253096cc731",
+   "id": "66bcd2ffe135",
+   "kind": "other",
+   "lessonKey": "e95fe46f189a",
    "pair": 1,
-   "raw": "ЛЕКЦИЯ ИСТОРИЯ РОССИИ Щербакова Е.И. 302",
+   "raw": "ЗАЧЕТ ЭК. ГЕОГРАФИЯ Гузенко И.С. 302",
    "segments": [
     {
      "groups": [],
      "room": "302",
      "subgroup": "",
-     "teacher": "Щербакова Е.И."
+     "teacher": "Гузенко И.С."
     }
    ],
    "start": "09:00",
-   "subject": "История России",
-   "subjectRaw": "ИСТОРИЯ РОССИИ",
+   "subject": "Зачет ЭК. география",
+   "subjectRaw": "ЗАЧЕТ ЭК. ГЕОГРАФИЯ",
    "timeOverride": false
   },
   {
@@ -15416,22 +15390,22 @@
    "flags": {
     "conflict": false
    },
-   "id": "7dd8975f1590",
+   "id": "d0d8c856bcc1",
    "kind": "other",
-   "lessonKey": "5dc042578548",
+   "lessonKey": "95fce83cee89",
    "pair": 2,
-   "raw": "ЗАЧЕТ ПСИХОЛОГИЯ И ЭКОНОМИЧЕСКОЕ ПОВЕДЕНИЕ Белоусова В.В. 302",
+   "raw": "ЗАЧЕТ ЭК. ГЕОГРАФИЯ Гузенко И.С. 302",
    "segments": [
     {
      "groups": [],
      "room": "302",
      "subgroup": "",
-     "teacher": "Белоусова В.В."
+     "teacher": "Гузенко И.С."
     }
    ],
    "start": "10:40",
-   "subject": "Зачет психология и экономическое поведение",
-   "subjectRaw": "ЗАЧЕТ ПСИХОЛОГИЯ И ЭКОНОМИЧЕСКОЕ ПОВЕДЕНИЕ",
+   "subject": "Зачет ЭК. география",
+   "subjectRaw": "ЗАЧЕТ ЭК. ГЕОГРАФИЯ",
    "timeOverride": false
   },
   {
@@ -15565,32 +15539,29 @@
    "timeOverride": false
   },
   {
-   "audience": "groups",
+   "audience": "stream",
    "cell": "Z4",
    "date": "2026-12-24",
    "end": "10:30",
    "flags": {
     "conflict": false
    },
-   "id": "97f902982b53",
+   "id": "2e493580345c",
    "kind": "other",
-   "lessonKey": "4e07d0f7ae21",
+   "lessonKey": "bb43e49ae2e5",
    "pair": 1,
-   "raw": "ЗАЧЕТ Психология и эконом поведение 2,4 гр. Белоусова В.В. 302",
+   "raw": "ЗАЧЕТ ПСИХОЛОГИЯ И ЭКОНОМИЧЕСКОЕ ПОВЕДЕНИЕ Белоусова В.В. 302",
    "segments": [
     {
-     "groups": [
-      2,
-      4
-     ],
+     "groups": [],
      "room": "302",
      "subgroup": "",
      "teacher": "Белоусова В.В."
     }
    ],
    "start": "09:00",
-   "subject": "Зачет психология и эконом поведение",
-   "subjectRaw": "ЗАЧЕТ Психология и эконом поведение",
+   "subject": "Зачет психология и экономическое поведение",
+   "subjectRaw": "ЗАЧЕТ ПСИХОЛОГИЯ И ЭКОНОМИЧЕСКОЕ ПОВЕДЕНИЕ",
    "timeOverride": false
   },
   {
@@ -15618,6 +15589,35 @@
     }
    ],
    "start": "10:40",
+   "subject": "Зачет психология и эконом поведение",
+   "subjectRaw": "ЗАЧЕТ Психология и эконом поведение",
+   "timeOverride": false
+  },
+  {
+   "audience": "groups",
+   "cell": "Z9",
+   "date": "2026-12-24",
+   "end": "13:55",
+   "flags": {
+    "conflict": false
+   },
+   "id": "d6b96d149815",
+   "kind": "other",
+   "lessonKey": "d960f2bb69ea",
+   "pair": 3,
+   "raw": "ЗАЧЕТ Психология и эконом поведение 2,4 гр. Белоусова В.В. 302",
+   "segments": [
+    {
+     "groups": [
+      2,
+      4
+     ],
+     "room": "302",
+     "subgroup": "",
+     "teacher": "Белоусова В.В."
+    }
+   ],
+   "start": "12:25",
    "subject": "Зачет психология и эконом поведение",
    "subjectRaw": "ЗАЧЕТ Психология и эконом поведение",
    "timeOverride": false
@@ -15888,8 +15888,8 @@
    "2027-01-22",
    "2027-01-23"
   ],
-  "hash": "5113492C233D9A0224DB63FEA800D1E89EAFEF62",
-  "mtime": 1796292184,
+  "hash": "7AA556DCF5635091D960604900AFFB8048AD423E",
+  "mtime": 1796297490,
   "name": "1_курс_Бакалавриат_2026.xlsx",
   "parser": 4,
   "sheet": "1 курс_СЕНТЯБРЬ_26, 1 курс_ОКТЯБРЬ_26, 1 курс_НОЯБРЬ_26, 1 курс_ДЕКАБРЬ_26 ",
